@@ -1,0 +1,70 @@
+{
+  "tiers": [
+    {
+      "label": {
+        "lt": "Partneriai",
+        "en": "Partners"
+      },
+      "logos": [
+        {
+          "name": "Trona Equestrian",
+          "logo": "img/partners/trona-navy.png",
+          "url": "https://tronaequestrian.com/",
+          "height": 66,
+          "caption": {
+            "lt": "",
+            "en": ""
+          }
+        },
+        {
+          "name": "Horsemarket",
+          "logo": "img/partners/horsemarket-navy.svg",
+          "url": "https://horsemarket.lt/",
+          "height": 36,
+          "caption": {
+            "lt": "",
+            "en": ""
+          }
+        },
+        {
+          "name": "Tobulas žirgas",
+          "logo": "img/partners/belmontas-navy.png",
+          "url": "https://belmontozirgynas.com/",
+          "height": 124,
+          "caption": {
+            "lt": "Belmonto žirgynas",
+            "en": "Belmontas Stud"
+          }
+        },
+        {
+          "name": "Bonn",
+          "logo": "img/partners/bonn-navy.png",
+          "url": "https://bonn-pi.vercel.app/",
+          "height": 52,
+          "caption": {
+            "lt": "",
+            "en": ""
+          }
+        }
+      ]
+    },
+    {
+      "label": {
+        "lt": "Technologinis partneris",
+        "en": "Technology partner"
+      },
+      "logos": [
+        {
+          "name": "BPL Technologies",
+          "logo": "img/partners/bpl-technologies-navy.png",
+          "url": "https://www.instagram.com/bpl.baltics/",
+          "height": 64,
+          "caption": {
+            "lt": "",
+            "en": ""
+          }
+        }
+      ]
+    }
+  ]
+}

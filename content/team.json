@@ -1,0 +1,32 @@
+{
+  "items": [
+    {
+      "name": "Paulina Repšytė",
+      "photo": "img/team-paulina.jpg",
+      "role": {
+        "lt": "Įkūrėja",
+        "en": "Founder"
+      },
+      "bio": {
+        "lt": "EQUIVOF įkūrėja ir dailiojo jojimo raitelė. Taip pat viena iš dailiojo jojimo komandos Aura Equestris įkūrėjų.",
+        "en": "Founder of EQUIVOF and a dressage rider. She is also one of the founders of the dressage team Aura Equestris."
+      },
+      "email": "paulina@equivof.com",
+      "instagram": "repsytee"
+    },
+    {
+      "name": "Lėja Urbšytė",
+      "photo": "img/team-leja.jpg",
+      "role": {
+        "lt": "Įkūrėja",
+        "en": "Founder"
+      },
+      "bio": {
+        "lt": "EQUIVOF įkūrėja ir dailiojo jojimo raitelė, tarptautinėse varžybose startuojanti už Lietuvą. Taip pat socialinių tinklų turinio kūrėja.",
+        "en": "Founder of EQUIVOF and a dressage rider competing internationally for Lithuania. She is also a social media content creator."
+      },
+      "email": "leja@equivof.com",
+      "instagram": "leja._.urb"
+    }
+  ]
+}

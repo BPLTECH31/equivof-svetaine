@@ -1,0 +1,59 @@
+{
+  "items": [
+    {
+      "image": "img/bw-rider.jpg",
+      "category": "var",
+      "alt": "Raitelė su juodu žirgu, nespalvota nuotrauka"
+    },
+    {
+      "image": "img/judge-bell.jpg",
+      "category": "uzk",
+      "alt": "Teisėjo varpelis ir rozetė ant stalo"
+    },
+    {
+      "image": "img/black-horse.jpg",
+      "category": "var",
+      "alt": "Raitelis su juodu žirgu manieže"
+    },
+    {
+      "image": "img/friends.jpg",
+      "category": "uzk",
+      "alt": "Raitelės ir žirgas lauke"
+    },
+    {
+      "image": "img/arena-light.jpg",
+      "category": "var",
+      "alt": "Žirgas ir raitelė saulėtame manieže"
+    },
+    {
+      "image": "img/grey-horse.jpg",
+      "category": "var",
+      "alt": "Raitelė su širmu žirgu"
+    },
+    {
+      "image": "img/pizza.jpg",
+      "category": "uzk",
+      "alt": "Pica varžybų dieną"
+    },
+    {
+      "image": "img/warmup.jpg",
+      "category": "var",
+      "alt": "Žirgas apšilimo metu"
+    },
+    {
+      "image": "img/chestnut.jpg",
+      "category": "var",
+      "alt": "Raitelė su bėriu žirgu atlieka testą"
+    },
+    {
+      "image": "img/horsemarket.jpg",
+      "category": "uzk",
+      "alt": "Dovanos dalyviams"
+    },
+    {
+      "image": "img/chestnut-close.jpg",
+      "category": "var",
+      "alt": "Bėrio žirgo ir raitelės stambus planas"
+    }
+  ]
+}

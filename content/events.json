@@ -1,0 +1,137 @@
+{
+  "items": [
+    {
+      "date": "2027-03-13",
+      "dateEnd": "2027-03-14",
+      "title": {
+        "lt": "Treniruotės su užsienio treneriu",
+        "en": "Clinic with an international coach"
+      },
+      "short": "",
+      "venue": {
+        "lt": "",
+        "en": ""
+      },
+      "tag": "clinic",
+      "registration": {
+        "type": "soon",
+        "url": "",
+        "email": ""
+      }
+    },
+    {
+      "date": "2027-04-18",
+      "dateEnd": "",
+      "title": {
+        "lt": "EQUIVOF Tour of Champions · I etapas",
+        "en": "EQUIVOF Tour of Champions · Stage I"
+      },
+      "short": "Tour of Champions I",
+      "venue": {
+        "lt": "",
+        "en": ""
+      },
+      "tag": "series",
+      "registration": {
+        "type": "soon",
+        "url": "",
+        "email": ""
+      }
+    },
+    {
+      "date": "2027-05-16",
+      "dateEnd": "",
+      "title": {
+        "lt": "EQUIVOF Tour of Champions · II etapas",
+        "en": "EQUIVOF Tour of Champions · Stage II"
+      },
+      "short": "Tour of Champions II",
+      "venue": {
+        "lt": "",
+        "en": ""
+      },
+      "tag": "series",
+      "registration": {
+        "type": "soon",
+        "url": "",
+        "email": ""
+      }
+    },
+    {
+      "date": "2027-06-20",
+      "dateEnd": "",
+      "title": {
+        "lt": "VOF Summer Training Cup",
+        "en": "VOF Summer Training Cup"
+      },
+      "short": "Summer Training Cup",
+      "venue": {
+        "lt": "",
+        "en": ""
+      },
+      "tag": "training",
+      "registration": {
+        "type": "soon",
+        "url": "",
+        "email": ""
+      }
+    },
+    {
+      "date": "2027-07-11",
+      "dateEnd": "",
+      "title": {
+        "lt": "EQUIVOF Tour of Champions · III etapas",
+        "en": "EQUIVOF Tour of Champions · Stage III"
+      },
+      "short": "Tour of Champions III",
+      "venue": {
+        "lt": "",
+        "en": ""
+      },
+      "tag": "series",
+      "registration": {
+        "type": "soon",
+        "url": "",
+        "email": ""
+      }
+    },
+    {
+      "date": "2027-08-14",
+      "dateEnd": "2027-08-15",
+      "title": {
+        "lt": "EQUIVOF Tour of Champions · Finalas",
+        "en": "EQUIVOF Tour of Champions · Final"
+      },
+      "short": "Tour of Champions Final",
+      "venue": {
+        "lt": "",
+        "en": ""
+      },
+      "tag": "final",
+      "registration": {
+        "type": "soon",
+        "url": "",
+        "email": ""
+      }
+    },
+    {
+      "date": "2027-10-17",
+      "dateEnd": "",
+      "title": {
+        "lt": "VOF Season-Closing Cup",
+        "en": "VOF Season-Closing Cup"
+      },
+      "short": "Season-Closing Cup",
+      "venue": {
+        "lt": "",
+        "en": ""
+      },
+      "tag": "closing",
+      "registration": {
+        "type": "soon",
+        "url": "",
+        "email": ""
+      }
+    }
+  ]
+}

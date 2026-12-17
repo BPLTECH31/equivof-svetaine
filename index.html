@@ -1,0 +1,370 @@
+<!DOCTYPE html>
+<html lang="lt">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>EQUIVOF · Dailiojo jojimo varžybos</title>
+<meta name="claude:search" content="Vieno puslapio dailiojo jojimo varžybų organizatoriaus svetainė lietuvių ir anglų kalbomis. Tamsiai mėlyna su žydra, žvaigždutėmis ir priklijuotomis nuotraukomis; skyriai apie komandą, varžybų kalendorių, naujienas, galeriją, partnerius ir kontaktus. Žirgų sporto renginių puslapis.">
+<meta name="description" content="EQUIVOF organizuoja dailiojo jojimo varžybas Lietuvoje: 2027 m. kalendorius, nuostatai, registracija, galerija ir partnerystė.">
+<link rel="icon" href="img/mark-navy.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&family=Allura&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<script>if(/(invite|recovery|confirmation|email_change)_token=/.test(location.hash))location.replace('/admin/'+location.hash);</script>
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="star" viewBox="0 0 100 100"><path d="M50 4 61 38 97 38 68 59 79 94 50 72 21 94 32 59 3 38 39 38Z" fill="none" stroke="currentColor" stroke-width="4" stroke-linejoin="round"/></symbol>
+    <symbol id="star-fill" viewBox="0 0 100 100"><path d="M50 4 61 38 97 38 68 59 79 94 50 72 21 94 32 59 3 38 39 38Z" fill="currentColor"/></symbol>
+    <symbol id="ig" viewBox="0 0 24 24"><rect x="2.5" y="2.5" width="19" height="19" rx="5.5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="4.3" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="17.6" cy="6.4" r="1.3" fill="currentColor"/></symbol>
+  </defs>
+</svg>
+
+<header class="top">
+  <a href="#" class="brand" aria-label="EQUIVOF">
+    <img src="img/mark-white.png" alt="" class="brand-logo"><span class="brand-word">EQUIVOF</span>
+  </a>
+  <nav class="nav" id="nav">
+    <a href="#apie" data-en="About us">Apie mus</a>
+    <a href="#varzybos" data-en="Competitions">Varžybos</a>
+    <a href="#naujienos" data-en="News">Naujienos</a>
+    <a href="#galerija" data-en="Gallery">Galerija</a>
+    <a href="#partneriai" data-en="Partners">Partneriai</a>
+    <a href="#kontaktai" data-en="Contact">Kontaktai</a>
+    <a href="#kalendorius" class="nav-cta" data-en="Season 2027">Sezonas 2027</a>
+  </nav>
+  <div class="lang" role="group" aria-label="Kalba / Language">
+    <button data-lang="lt" class="on">LT</button><button data-lang="en">EN</button>
+  </div>
+  <button class="burger" aria-label="Meniu" aria-expanded="false" aria-controls="nav"><span></span><span></span></button>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+  <svg class="st s1"><use href="#star"/></svg>
+  <svg class="st s2"><use href="#star"/></svg>
+  <svg class="st s3"><use href="#star-fill"/></svg>
+
+  <div class="hero-text">
+    <p class="kicker" data-en="Dressage competitions · Lithuania">Dailiojo jojimo varžybos · Lietuva</p>
+    <h1>Ride, meet<br>&amp; compete.</h1>
+    <p class="script hero-script" data-en="season 2027">sezonas 2027</p>
+    <p class="lead" data-en="We organise dressage competitions where both rider and horse feel at their best. From first starts to the final, with clear organisation, a warm atmosphere and rosettes worth working for.">Organizuojame dailiojo jojimo varžybas, kuriose gera ir raiteliui, ir žirgui. Nuo pirmųjų startų iki finalo, su aiškia tvarka, šilta atmosfera ir rozetėmis, dėl kurių verta stengtis.</p>
+    <div class="hero-btns">
+      <a href="#kalendorius" class="btn btn-light" data-en="2027 calendar">2027 kalendorius</a>
+      <a href="#apie" class="btn-line" data-en="Meet the team →">Susipažinkite su komanda →</a>
+    </div>
+  </div>
+
+  <div class="hero-photos">
+    <figure class="ph ph-main tape"><img src="img/arena.jpg" alt="Raitelė su žirgu manieže prieš startą"></figure>
+    <figure class="ph ph-small tape tape-r"><img src="img/riders-smile.jpg" alt="Dvi raitelės po varžybų"></figure>
+    <div class="next" id="next-start" hidden></div>
+  </div>
+</section>
+
+<div class="ribbon" aria-label="2027">
+  <div class="ribbon-track" id="ribbon"></div>
+</div>
+
+<!-- APIE -->
+<section class="sec about" id="apie">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="kicker dark" data-en="The team">Komanda</p>
+      <h2 data-en='About <span class="script">us</span>'>Apie <span class="script">mus</span></h2>
+    </div>
+
+    <div class="about-grid">
+      <div class="about-intro">
+        <p class="big" data-en="EQUIVOF is a team of equestrian enthusiasts that has been organising dressage competitions in Lithuania since autumn 2024.">EQUIVOF yra žirgų sporto entuziastų komanda, kuri nuo 2024 m. rudens rengia dailiojo jojimo varžybas Lietuvoje.</p>
+        <div class="numbers">
+          <div><b>2</b><span data-en="full competition seasons">pilni varžybų sezonai</span></div>
+          <div><b>10</b><span data-en="competitions held">surengtų varžybų</span></div>
+          <div><b>7</b><span data-en="events in the 2027 calendar">renginiai 2027 m. kalendoriuje</span></div>
+        </div>
+        <figure class="ph about-ph tape"><img src="img/autumn-walk.jpg" alt="Raitelės su žirgais rudeniniame kelyje"></figure>
+      </div>
+
+      <ol class="about-list">
+        <li>
+          <span class="no">01</span>
+          <div>
+            <h3 data-en="What we do">Veikla</h3>
+            <p data-en="We organise dressage competition series and individual competitions, from training shows to the &lt;em&gt;Tour of Champions&lt;/em&gt; final. We also host clinics with international coaches and work together with stables and other event organisers.">Organizuojame dailiojo jojimo varžybų serijas ir pavienes varžybas: nuo treniruočių varžybų iki <em>Tour of Champions</em> finalo. Taip pat rengiame treniruotes su užsienio treneriais ir bendradarbiaujame su žirgynais bei kitais renginių organizatoriais.</p>
+          </div>
+        </li>
+        <li>
+          <span class="no">02</span>
+          <div>
+            <h3 data-en="Mission">Misija</h3>
+            <p data-en="To grow equestrian sport in Lithuania by making competing accessible and enjoyable not only for professionals, but also for amateurs, young riders and young horses.">Skatinti žirginį sportą Lietuvoje, kad startuoti varžybose būtų prieinama ir smagu ne tik profesionalams, bet ir mėgėjams, jauniems raiteliams bei jauniems žirgams.</p>
+          </div>
+        </li>
+        <li>
+          <span class="no">03</span>
+          <div>
+            <h3 data-en="Experience">Patirtis</h3>
+            <p data-en="Over two seasons we have held 10 competitions and grown together with our riders and their horses. We know what a smooth show office, start lists published on time and a well prepared arena mean.">Per du sezonus surengėme 10 varžybų ir augome kartu su raiteliais bei jų žirgais. Žinome, ką reiškia sklandus sekretoriatas, laiku paskelbti startų protokolai ir gerai paruošta arena.</p>
+          </div>
+        </li>
+        <li>
+          <span class="no">04</span>
+          <div>
+            <h3 data-en="Values">Vertybės</h3>
+            <p data-en="The welfare of the horse comes first. Clear rules, fair judging and a friendly atmosphere where every combination feels welcome, whether it is their first start or their hundredth.">Žirgo gerovė pirmiausia. Aiškios taisyklės, sąžiningas teisėjavimas ir jauki atmosfera, kurioje kiekviena pora jaučiasi laukiama, nesvarbu, ar tai pirmasis, ar šimtasis startas.</p>
+          </div>
+        </li>
+      </ol>
+    </div>
+
+    <div class="team">
+      <div class="team-head">
+        <h3 data-en='EQUIVOF &lt;span class="script"&gt;team&lt;/span&gt;'>EQUIVOF <span class="script">komanda</span></h3>
+      </div>
+      <div class="team-grid" id="team"></div>
+    </div>
+  </div>
+</section>
+
+<!-- VARŽYBOS -->
+<section class="sec comps" id="varzybos">
+  <svg class="st s4"><use href="#star"/></svg>
+  <div class="wrap">
+    <div class="sec-head light">
+      <p class="kicker" data-en="Season 2027">Sezonas 2027</p>
+      <h2 data-en="Competitions">Varžybos</h2>
+      <p class="sec-sub" data-en="Save the dates. The venue, schedule and rules of each event are published at least one month before the competition.">Pasižymėkite datas. Kiekvieno renginio vieta, programa ir nuostatai skelbiami likus ne mažiau kaip mėnesiui iki starto.</p>
+    </div>
+
+    <div class="cal" id="kalendorius"></div>
+
+    <div class="info-grid">
+      <details class="info" open>
+        <summary data-en="Competition programme">Varžybų programa</summary>
+        <div class="info-body">
+          <p data-en="The programme of each competition (order of starts, times, arena details) is published with the event. A typical day:">Kiekvienų varžybų programa (startų tvarka, laikai, arenos informacija) skelbiama prie konkretaus renginio. Įprasta dienos eiga:</p>
+          <ul class="dash">
+            <li data-en="Arena walk and warm-up">Arenos apžiūra ir apšilimas</li>
+            <li data-en="Starts by class, from the lowest to the highest level">Startai pagal klases, nuo žemiausios iki aukščiausios</li>
+            <li data-en="Prize giving after each class or at the end of the day">Apdovanojimai po kiekvienos klasės arba dienos pabaigoje</li>
+          </ul>
+        </div>
+      </details>
+      <details class="info">
+        <summary data-en="Categories and classes">Dalyvių kategorijos ir rungtys</summary>
+        <div class="info-body">
+          <ul class="dash">
+            <li data-en="&lt;b&gt;Children and young riders.&lt;/b&gt; Easier tests for first starts"><b>Vaikai ir jaunieji raiteliai.</b> Lengvesni testai pirmiesiems startams</li>
+            <li data-en="&lt;b&gt;Amateurs.&lt;/b&gt; Starts without a licence, a great place to begin"><b>Mėgėjai.</b> Startai be licencijos, puiki vieta pradėti</li>
+            <li data-en="&lt;b&gt;Young horses.&lt;/b&gt; A calm first experience of competing"><b>Jauni žirgai.</b> Ramus pirmųjų startų patyrimas</li>
+            <li data-en="&lt;b&gt;Open class.&lt;/b&gt; Higher level tests"><b>Atviroji klasė.</b> Aukštesnio lygio testai</li>
+            <li data-en="&lt;b&gt;Test of Choice.&lt;/b&gt; The rider chooses the test"><b>Test of Choice.</b> Raitelis pats renkasi testą</li>
+          </ul>
+          <p class="note" data-en="The exact list of classes and tests is in the rules of each competition.">Tikslus klasių ir testų sąrašas pateikiamas kiekvienų varžybų nuostatuose.</p>
+        </div>
+      </details>
+      <details class="info">
+        <summary data-en="Competition rules">Varžybų nuostatai</summary>
+        <div class="info-body">
+          <p data-en="The rules include dates, venue, classes, tests, entry fees, prizes and entry deadlines.">Nuostatuose rasite datas, vietą, klases, testus, startinius mokesčius, prizus ir registracijos terminus.</p>
+          <span class="file" data-en="Rules 2027 (PDF), coming soon">Nuostatai 2027 (PDF), netrukus</span>
+        </div>
+      </details>
+      <details class="info" id="registracija">
+        <summary data-en="Registration">Registracijos informacija</summary>
+        <div class="info-body">
+          <p data-en="Registration for each event opens separately. When it opens, you will find a registration button or instructions right next to the event in the calendar above.">Registracija į kiekvieną renginį atidaroma atskirai. Kai ji prasidės, registracijos mygtuką arba instrukcijas rasite prie konkretaus renginio kalendoriuje.</p>
+          <ul class="dash">
+            <li data-en="Competitions: online registration via the link next to the event">Varžybos: registracija internetu per nuorodą prie renginio</li>
+            <li data-en="Clinics: registration by email">Treniruotės: registracija el. paštu</li>
+          </ul>
+          <p class="note" data-en="Follow our Instagram so you do not miss the opening.">Sekite mūsų Instagram, kad nepraleistumėte registracijos pradžios.</p>
+        </div>
+      </details>
+    </div>
+  </div>
+</section>
+
+<!-- NAUJIENOS -->
+<section class="sec news" id="naujienos">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="kicker dark" data-en="What's new">Kas naujo</p>
+      <h2 data-en="News">Naujienos</h2>
+    </div>
+
+    <div class="news-grid" id="news"></div>
+
+    <div class="letter">
+      <svg class="st s5"><use href="#star"/></svg>
+      <div>
+        <h3 data-en="Newsletter">Naujienlaiškis</h3>
+        <p data-en="Rules, registration openings and start lists straight to your inbox. We only write when there is something to say.">Nuostatai, registracijos pradžia ir startų protokolai tiesiai į el. paštą. Rašome tik tada, kai yra ką pasakyti.</p>
+      </div>
+      <form class="letter-form" id="newsletter">
+        <label class="sr" for="nl-email">El. paštas</label>
+        <input type="email" id="nl-email" placeholder="jusu@pastas.lt" data-en-ph="you@email.com" required>
+        <button class="btn" type="submit" data-en="Subscribe">Prenumeruoti</button>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- PARTNERIAI -->
+<section class="sec partners" id="partneriai">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="kicker dark" data-en="Stronger together">Kartu stipresni</p>
+      <h2 data-en="Partners">Partneriai</h2>
+    </div>
+
+    <div id="partner-tiers"></div>
+
+    <div class="become" id="tapti-partneriu">
+      <div class="become-head">
+        <h3 data-en='Become a &lt;span class="script"&gt;partner&lt;/span&gt;'>Tapkite <span class="script">partneriu</span></h3>
+        <p data-en="Pick the level of partnership that suits you, tick what matters most, and we will come back with a tailored proposal.">Pasirinkite Jums tinkantį partnerystės lygį, pažymėkite, kas svarbiausia, ir atsiųsime pasiūlymą, pritaikytą būtent Jums.</p>
+      </div>
+
+      <form id="partner-form">
+        <div class="tiers" role="radiogroup">
+          <label class="tier">
+            <input type="radio" name="tier" id="tier-1" value="Renginio rėmėjas" checked>
+            <span class="tier-card">
+              <svg class="tier-star"><use href="#star"/></svg>
+              <span class="tier-kicker" data-en="One event">Vienos varžybos</span>
+              <span class="tier-name" data-en="Event sponsor">Renginio rėmėjas</span>
+              <span class="tier-desc" data-en="Prizes or gifts for winners, your logo on our Instagram and on the day's start lists.">Prizai ar dovanos nugalėtojams, logotipas mūsų Instagram ir dienos startų protokoluose.</span>
+            </span>
+          </label>
+          <label class="tier">
+            <input type="radio" name="tier" id="tier-2" value="Oficialus partneris">
+            <span class="tier-card">
+              <svg class="tier-star"><use href="#star-fill"/></svg>
+              <span class="tier-kicker" data-en="One class, all season">Viena klasė visą sezoną</span>
+              <span class="tier-name" data-en="Official partner">Oficialus partneris</span>
+              <span class="tier-desc" data-en="The class carries your name, your rosettes and banner at every stage, plus a stand on the day.">Klasė su Jūsų vardu, Jūsų rozetės ir reklaminė juosta kiekviename etape, prekybos vieta.</span>
+            </span>
+          </label>
+          <label class="tier tier-top">
+            <input type="radio" name="tier" id="tier-3" value="Generalinis partneris">
+            <span class="tier-card">
+              <span class="tier-stars"><svg><use href="#star-fill"/></svg><svg><use href="#star-fill"/></svg><svg><use href="#star-fill"/></svg></span>
+              <span class="tier-kicker">Tour of Champions</span>
+              <span class="tier-name" data-en="Principal partner">Generalinis partneris</span>
+              <span class="tier-desc" data-en="Your brand across the whole series and the final, content created together and a place in the newsletter.">Jūsų prekės ženklas visoje serijoje ir finale, bendrai kuriamas turinys ir vieta naujienlaiškyje.</span>
+            </span>
+          </label>
+        </div>
+
+        <fieldset class="perks">
+          <legend data-en="What matters most to you?">Kas Jums svarbiausia?</legend>
+          <label><input type="checkbox" id="pk-1" name="perk" value="Matomumas Instagram"><span data-en="Instagram visibility">Matomumas Instagram</span></label>
+          <label><input type="checkbox" id="pk-2" name="perk" value="Logotipas arenoje"><span data-en="Logo at the arena">Logotipas arenoje</span></label>
+          <label><input type="checkbox" id="pk-3" name="perk" value="Prekybos vieta"><span data-en="Stand on the day">Prekybos vieta</span></label>
+          <label><input type="checkbox" id="pk-4" name="perk" value="Prizai nugalėtojams"><span data-en="Prizes for winners">Prizai nugalėtojams</span></label>
+          <label><input type="checkbox" id="pk-5" name="perk" value="Bendras turinys"><span data-en="Joint content">Bendras turinys</span></label>
+          <label><input type="checkbox" id="pk-6" name="perk" value="Produkto pristatymas"><span data-en="Product launch">Produkto pristatymas</span></label>
+        </fieldset>
+
+        <div class="become-foot">
+          <label class="sr" for="pf-company">Įmonė</label>
+          <input id="pf-company" name="company" placeholder="Įmonės pavadinimas" data-en-ph="Company name" required>
+          <label class="sr" for="pf-email">El. paštas</label>
+          <input id="pf-email" name="email" type="email" placeholder="El. paštas" data-en-ph="Email" required>
+          <button class="btn" type="submit" data-en="Send request">Siųsti užklausą</button>
+        </div>
+        <p class="become-contact"><span data-en="Partnership enquiries:">Partnerystės klausimais:</span> <a href="mailto:partnerships@equivof.com">partnerships@equivof.com</a></p>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- GALERIJA -->
+<section class="sec gallery" id="galerija">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="kicker dark" data-en="Moments">Akimirkos</p>
+      <h2 data-en="Gallery">Galerija</h2>
+    </div>
+    <div class="filters" role="tablist">
+      <button class="on" data-f="all" data-en="All">Viskas</button>
+      <button data-f="var" data-en="Competitions">Varžybos</button>
+      <button data-f="uzk" data-en="Behind the scenes">Užkulisiai</button>
+    </div>
+    <div class="masonry" id="gallery"></div>
+    <p class="gallery-more" data-en='More photos from our competitions on &lt;a href="https://www.instagram.com/equivof_/" target="_blank" rel="noopener"&gt;Instagram&lt;/a&gt;.'>Daugiau nuotraukų iš varžybų rasite mūsų <a href="https://www.instagram.com/equivof_/" target="_blank" rel="noopener">Instagram</a> paskyroje.</p>
+  </div>
+</section>
+
+<!-- KONTAKTAI -->
+<section class="sec contact" id="kontaktai">
+  <svg class="st s6"><use href="#star"/></svg>
+  <svg class="st s7"><use href="#star-fill"/></svg>
+  <div class="wrap contact-grid">
+    <div>
+      <p class="kicker" data-en="Contact">Kontaktai</p>
+      <h2 data-en='Planning a show?&lt;br&gt;&lt;span class="script"&gt;hire us&lt;/span&gt;'>Rengiate varžybas?<br><span class="script">pasamdykite mus</span></h2>
+      <p class="lead" data-en="Have an arena, a stable or an idea for an event but not enough hands? We can take over the whole organisation or just part of it.">Turite maniežą, žirgyną ar idėją renginiui, bet trūksta rankų? Galime perimti visą organizavimą arba jo dalį.</p>
+      <ul class="hire">
+        <li data-en="Competition planning and rules">Varžybų planavimas ir nuostatai</li>
+        <li data-en="Entries, show office and start lists">Registracija, sekretoriatas ir startų protokolai</li>
+        <li data-en="Coordination of judges and staff">Teisėjų ir personalo koordinavimas</li>
+        <li data-en="Prize giving, rosettes and sponsor search">Apdovanojimai, rozetės ir rėmėjų paieška</li>
+        <li data-en="Social media communication">Komunikacija socialiniuose tinkluose</li>
+      </ul>
+    </div>
+    <div class="contact-card">
+      <dl>
+        <dt data-en="General">Bendri klausimai</dt>
+        <dd><a href="mailto:info@equivof.com">info@equivof.com</a></dd>
+        <dt data-en="Partnerships">Partnerystė</dt>
+        <dd><a href="mailto:partnerships@equivof.com">partnerships@equivof.com</a></dd>
+        <dt data-en="Press">Žiniasklaida</dt>
+        <dd><a href="mailto:press@equivof.com">press@equivof.com</a></dd>
+        <dt>Instagram</dt>
+        <dd class="igs">
+          <a href="https://www.instagram.com/equivof_/" target="_blank" rel="noopener"><svg><use href="#ig"/></svg>@equivof_</a>
+        </dd>
+        <dt>LinkedIn</dt>
+        <dd><a href="https://www.linkedin.com/company/equivof/" target="_blank" rel="noopener">EQUIVOF</a></dd>
+      </dl>
+      <form class="cform" id="contact-form">
+        <label><span data-en="Name">Vardas</span><input id="cf-name" name="name" required></label>
+        <label><span data-en="Email">El. paštas</span><input id="cf-email" name="email" type="email" required></label>
+        <label><span data-en="Topic">Tema</span>
+          <select id="cf-topic" name="topic">
+            <option value="Varžybų organizavimas" data-en="Organising a competition">Varžybų organizavimas</option>
+            <option value="Partnerystė" data-en="Partnership">Partnerystė</option>
+            <option value="Žiniasklaida" data-en="Press">Žiniasklaida</option>
+            <option value="Registracija" data-en="Registration">Registracija</option>
+            <option value="Kita" data-en="Other">Kita</option>
+          </select>
+        </label>
+        <label><span data-en="Message">Žinutė</span><textarea id="cf-msg" name="msg" rows="4" required></textarea></label>
+        <button class="btn btn-light" type="submit" data-en="Send">Siųsti</button>
+      </form>
+    </div>
+  </div>
+</section>
+
+<footer class="foot">
+  <img src="img/logo-navy.png" alt="EQUIVOF" class="foot-logo">
+  <p data-en="Dressage competition organiser · Lithuania">Dailiojo jojimo varžybų organizavimas · Lietuva</p>
+  <p class="foot-ig"><a href="https://www.instagram.com/equivof_/" target="_blank" rel="noopener"><svg><use href="#ig"/></svg>@equivof_</a></p>
+  <p class="foot-small">© <span id="yr">2027</span> EQUIVOF · <a href="mailto:info@equivof.com">info@equivof.com</a></p>
+  <a class="made" href="https://www.instagram.com/bpl.baltics/" target="_blank" rel="noopener">
+    <span data-en="Website by">Svetainę sukūrė</span>
+    <img src="img/partners/bpl-technologies-navy.png" alt="BPL Technologies">
+  </a>
+</footer>
+
+<div class="lightbox" id="lb" hidden><img alt=""><button aria-label="Uždaryti">×</button></div>
+
+<script src="script.js"></script>
+</body>
+</html>

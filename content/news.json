@@ -1,0 +1,55 @@
+{
+  "items": [
+    {
+      "date": "2026-12-07",
+      "image": "img/sponsor.jpg",
+      "title": {
+        "lt": "Trona Equestrian remia seriją",
+        "en": "Trona Equestrian sponsors the series"
+      },
+      "text": {
+        "lt": "Trona Equestrian tampa varžybų serijos EQUIVOF Tour of Champions rėmėju. Ačiū, kad tikite tuo, ką darome!",
+        "en": "Trona Equestrian becomes the sponsor of the EQUIVOF Tour of Champions series. Thank you for believing in what we do!"
+      },
+      "link": "#partneriai",
+      "linkText": {
+        "lt": "Partneriai",
+        "en": "Partners"
+      }
+    },
+    {
+      "date": "2026-12-05",
+      "image": "img/season2027.jpg",
+      "title": {
+        "lt": "Paskelbtas 2027 m. kalendorius",
+        "en": "2027 calendar announced"
+      },
+      "text": {
+        "lt": "Laukia aktyvus dailiojo jojimo sezonas: septyni renginiai nuo kovo iki spalio, įskaitant keturis Tour of Champions etapus.",
+        "en": "An active dressage season ahead: seven events from March to October, including four stages of the Tour of Champions."
+      },
+      "link": "#kalendorius",
+      "linkText": {
+        "lt": "Žiūrėti datas",
+        "en": "See the dates"
+      }
+    },
+    {
+      "date": "2026-10-28",
+      "image": "img/birthday.jpg",
+      "title": {
+        "lt": "EQUIVOF jau dveji!",
+        "en": "EQUIVOF turns two!"
+      },
+      "text": {
+        "lt": "Du pilni sezonai ir 10 varžybų. Didžiuojamės kiekviena pora, kuri augo kartu su mumis. 2027 metais laukia dar daugiau.",
+        "en": "Two full seasons and 10 competitions. We are proud of every combination that has grown with us. 2027 has even more in store."
+      },
+      "link": "https://www.instagram.com/equivof_/",
+      "linkText": {
+        "lt": "Instagram",
+        "en": "Instagram"
+      }
+    }
+  ]
+}

@@ -1,0 +1,188 @@
+# EQUIVOF svetainės redaktorius (Decap CMS)
+# Prisijungimas: equivof.com/admin  (Netlify Identity, tik pakviesti žmonės)
+backend:
+  name: git-gateway
+  branch: main
+  commit_messages:
+    update: 'Atnaujinta: {{collection}} / {{slug}}'
+
+locale: lt
+site_url: https://equivof.com
+display_url: https://equivof.com
+logo_url: /img/logo-navy.png
+
+media_folder: img/uploads
+public_folder: img/uploads
+
+collections:
+  - name: turinys
+    label: Svetainės turinys
+    editor: { preview: false }
+    files:
+
+      - name: events
+        label: Varžybų kalendorius
+        file: content/events.json
+        fields:
+          - label: Renginiai
+            name: items
+            widget: list
+            label_singular: renginį
+            summary: '{{fields.date}} · {{fields.title.lt}}'
+            fields:
+              - { label: 'Data', name: date, widget: datetime, time_format: false, date_format: 'YYYY-MM-DD', format: 'YYYY-MM-DD', picker_utc: true }
+              - { label: 'Pabaigos data (jei renginys kelių dienų)', name: dateEnd, widget: datetime, time_format: false, date_format: 'YYYY-MM-DD', format: 'YYYY-MM-DD', picker_utc: true, required: false }
+              - label: Pavadinimas
+                name: title
+                widget: object
+                fields:
+                  - { label: 'Lietuviškai', name: lt, widget: string }
+                  - { label: 'Angliškai', name: en, widget: string, required: false }
+              - { label: 'Trumpas pavadinimas judančiai juostai po viršeliu (palikus tuščią, juostoje nerodomas)', name: short, widget: string, required: false }
+              - label: Vieta (palikus tuščią rodoma „Vieta bus paskelbta“)
+                name: venue
+                widget: object
+                collapsed: true
+                fields:
+                  - { label: 'Lietuviškai', name: lt, widget: string, required: false }
+                  - { label: 'Angliškai', name: en, widget: string, required: false }
+              - label: Tipas
+                name: tag
+                widget: select
+                options:
+                  - { label: 'Treniruotės', value: clinic }
+                  - { label: 'Serija', value: series }
+                  - { label: 'Treniruočių varžybos', value: training }
+                  - { label: 'Finalas', value: final }
+                  - { label: 'Sezono uždarymas', value: closing }
+              - label: Registracija
+                name: registration
+                widget: object
+                fields:
+                  - label: Būsena
+                    name: type
+                    widget: select
+                    default: soon
+                    options:
+                      - { label: 'Registracija netrukus', value: soon }
+                      - { label: 'Registracija per nuorodą (LiveJumping)', value: link }
+                      - { label: 'Registracija el. paštu', value: email }
+                      - { label: 'Registracija baigta', value: closed }
+                  - { label: 'Nuoroda (kai registracija per nuorodą)', name: url, widget: string, required: false }
+                  - { label: 'El. paštas (kai registracija el. paštu)', name: email, widget: string, required: false }
+
+      - name: news
+        label: Naujienos
+        file: content/news.json
+        fields:
+          - label: Naujienos (svetainėje rodomos 3 naujausios)
+            name: items
+            widget: list
+            label_singular: naujieną
+            summary: '{{fields.date}} · {{fields.title.lt}}'
+            fields:
+              - { label: 'Data', name: date, widget: datetime, time_format: false, date_format: 'YYYY-MM-DD', format: 'YYYY-MM-DD', picker_utc: true }
+              - { label: 'Nuotrauka', name: image, widget: image, required: false }
+              - label: Antraštė
+                name: title
+                widget: object
+                fields:
+                  - { label: 'Lietuviškai', name: lt, widget: string }
+                  - { label: 'Angliškai', name: en, widget: string, required: false }
+              - label: Tekstas
+                name: text
+                widget: object
+                fields:
+                  - { label: 'Lietuviškai', name: lt, widget: text }
+                  - { label: 'Angliškai', name: en, widget: text, required: false }
+              - { label: 'Nuoroda (neprivaloma, pvz. https://... arba #kalendorius)', name: link, widget: string, required: false }
+              - label: Nuorodos tekstas
+                name: linkText
+                widget: object
+                collapsed: true
+                required: false
+                fields:
+                  - { label: 'Lietuviškai', name: lt, widget: string, required: false }
+                  - { label: 'Angliškai', name: en, widget: string, required: false }
+
+      - name: team
+        label: Komanda
+        file: content/team.json
+        fields:
+          - label: Žmonės
+            name: items
+            widget: list
+            label_singular: žmogų
+            summary: '{{fields.name}}'
+            fields:
+              - { label: 'Vardas, pavardė', name: name, widget: string }
+              - { label: 'Nuotrauka (geriausia stačia)', name: photo, widget: image }
+              - label: Pareigos
+                name: role
+                widget: object
+                fields:
+                  - { label: 'Lietuviškai', name: lt, widget: string }
+                  - { label: 'Angliškai', name: en, widget: string, required: false }
+              - label: Trumpai apie
+                name: bio
+                widget: object
+                fields:
+                  - { label: 'Lietuviškai', name: lt, widget: text }
+                  - { label: 'Angliškai', name: en, widget: text, required: false }
+              - { label: 'El. paštas', name: email, widget: string, required: false }
+              - { label: 'Instagram vardas (be @)', name: instagram, widget: string, required: false }
+
+      - name: partners
+        label: Partneriai
+        file: content/partners.json
+        fields:
+          - label: Partnerių grupės
+            name: tiers
+            widget: list
+            label_singular: grupę
+            summary: '{{fields.label.lt}}'
+            fields:
+              - label: Grupės pavadinimas
+                name: label
+                widget: object
+                fields:
+                  - { label: 'Lietuviškai', name: lt, widget: string }
+                  - { label: 'Angliškai', name: en, widget: string, required: false }
+              - label: Logotipai
+                name: logos
+                widget: list
+                label_singular: logotipą
+                summary: '{{fields.name}}'
+                fields:
+                  - { label: 'Pavadinimas', name: name, widget: string }
+                  - { label: 'Logotipas (PNG ar SVG, permatomas fonas)', name: logo, widget: image }
+                  - { label: 'Svetainės nuoroda', name: url, widget: string, required: false }
+                  - { label: 'Aukštis pikseliais (dažniausiai nuo 40 iki 70)', name: height, widget: number, value_type: int, default: 50, min: 20, max: 160 }
+                  - label: Užrašas po logotipu (neprivaloma)
+                    name: caption
+                    widget: object
+                    collapsed: true
+                    required: false
+                    fields:
+                      - { label: 'Lietuviškai', name: lt, widget: string, required: false }
+                      - { label: 'Angliškai', name: en, widget: string, required: false }
+
+      - name: gallery
+        label: Galerija
+        file: content/gallery.json
+        fields:
+          - label: Nuotraukos
+            name: items
+            widget: list
+            label_singular: nuotrauką
+            summary: '{{fields.alt}}'
+            fields:
+              - { label: 'Nuotrauka', name: image, widget: image }
+              - label: Kategorija
+                name: category
+                widget: select
+                default: var
+                options:
+                  - { label: 'Varžybos', value: var }
+                  - { label: 'Užkulisiai', value: uzk }
+              - { label: 'Trumpas aprašymas (kas nuotraukoje)', name: alt, widget: string }
