@@ -214,7 +214,7 @@ h3{font-size:19px;letter-spacing:.02em}
 .ptier{text-align:center;padding:10px 0 56px}
 .ptier+.ptier{border-top:1px solid var(--line);padding-top:56px}
 .ptier-label{font-size:13px;font-weight:700;letter-spacing:.3em;text-transform:uppercase;color:var(--navy);margin-bottom:34px}
-.plogos{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:44px 88px}
+.plogos{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:44px 56px}
 .plogos a{display:flex;align-items:center;justify-content:center;text-decoration:none;color:var(--navy);transition:opacity .2s,transform .3s}
 .plogos a:hover{opacity:.7;transform:translateY(-2px)}
 .plogos img{width:auto;max-width:100%;object-fit:contain}

@@ -10,7 +10,7 @@
           "name": "Trona Equestrian",
           "logo": "img/partners/trona-navy.png",
           "url": "https://tronaequestrian.com/",
-          "height": 66,
+          "height": 58,
           "caption": {
             "lt": "",
             "en": ""
@@ -41,6 +41,16 @@
           "logo": "img/partners/bonn-navy.png",
           "url": "https://bonn-pi.vercel.app/",
           "height": 52,
+          "caption": {
+            "lt": "",
+            "en": ""
+          }
+        },
+        {
+          "name": "Dog Re-Look",
+          "logo": "img/partners/dogrelook-navy.png",
+          "url": "https://www.dogrelook.com/",
+          "height": 96,
           "caption": {
             "lt": "",
             "en": ""
