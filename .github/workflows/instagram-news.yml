@@ -1,0 +1,40 @@
+name: Instagram naujienos
+
+on:
+  schedule:
+    - cron: '23 5 * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['.github/instagram.json']
+
+permissions:
+  contents: write
+  actions: write
+
+concurrency: instagram-news
+
+jobs:
+  import:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - run: node .github/scripts/instagram-news.mjs
+      - name: Publikuoti
+        run: |
+          git add content/news.json img/uploads .github/instagram.json
+          git diff --cached --quiet && exit 0
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'Naujienos iš Instagram'
+          git pull --rebase origin main
+          git push origin HEAD:main
+      # GitHub išjungia tvarkaraštį po 60 dienų be pakeitimų, todėl jis kaskart patvirtinamas iš naujo.
+      - name: Palaikyti tvarkaraštį
+        if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh api -X PUT "repos/${{ github.repository }}/actions/workflows/instagram-news.yml/enable"

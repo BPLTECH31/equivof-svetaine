@@ -40,6 +40,12 @@ Viršelio, „Apie mus“ ir kontaktų tekstai keičiasi retai, todėl jie liko 
 
 **Nuostatai (PDF)**: įkelkite PDF ir `index.html` eilutę `<span class="file" ...>` pakeiskite į `<a class="btn btn-light" href="nuostatai-2027.pdf">Atsisiųsti nuostatus</a>`.
 
+## Naujienos iš Instagram
+Kasdien ryte GitHub Actions (`.github/workflows/instagram-news.yml`) patikrina @equivof_ įrašus per Behold.so ir naujus prideda prie „Naujienų“. Ne dažniau kaip kas 3 dienas, kad užtektų Netlify kreditų.
+- Kiekvienas įrašas pridedamas vieną kartą. Redaktoriuje jį galima taisyti arba ištrinti, jis nebegrįš.
+- Dvikalbiame įraše angliška dalis turi prasidėti 🇬🇧 vėliava, tada ji patenka į EN versiją. Tekstas neverčiamas.
+- Išjungti: `.github/instagram.json` laukelį `feed` palikti tuščią.
+
 ## Formos
 Kontaktų, naujienlaiškio ir partnerystės formos atidaro el. laišką (info@, partnerships@, press@equivof.com). Jei norėsite, kad užklausos ateitų be el. pašto programos, galima įjungti Netlify Forms.
 

@@ -93,7 +93,7 @@ collections:
                 name: text
                 widget: object
                 fields:
-                  - { label: 'Lietuviškai', name: lt, widget: text }
+                  - { label: 'Lietuviškai', name: lt, widget: text, required: false }
                   - { label: 'Angliškai', name: en, widget: text, required: false }
               - { label: 'Nuoroda (neprivaloma, pvz. https://... arba #kalendorius)', name: link, widget: string, required: false }
               - label: Nuorodos tekstas
